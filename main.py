@@ -14,4 +14,4 @@ else:
     print("The number is odd.")
 
 print("Fahrenheit:", fahrenheit_result)
-print(greet("Mahamud"))
+print(greet("Amiir"))
